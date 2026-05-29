@@ -1,0 +1,12 @@
+
+> yesallinai.com@0.1.0 start
+> next start
+
+   ▲ Next.js 15.5.18
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.3.206:3000
+
+ ✓ Starting...
+ ⚠ Attempted to load @next/swc-win32-x64-msvc, but an error occurred: \\?\C:\Users\Sean.He\Desktop\项目开发\yesallinai.com\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node is not a valid Win32 application.
+\\?\C:\Users\Sean.He\Desktop\项目开发\yesallinai.com\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node
+[Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id]
